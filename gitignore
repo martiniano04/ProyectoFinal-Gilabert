@@ -1,0 +1,26 @@
+# Ignorar archivos CSS compilados (opcional si querés sólo subir SCSS)
+css/*.css
+
+# Ignorar archivos SASS temporales o backups
+scss/*.sass-cache/
+scss/*.css.map
+
+# Node modules (si usás node-sass o algún entorno con node)
+node_modules/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archivos de editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build output si usás algún task runner o build tool
+dist/
+build/

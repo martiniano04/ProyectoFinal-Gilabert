@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Últimas noticias, partidos, estadísticas y novedades de la NBA." />
+  <meta name="keywords" content="NBA, baloncesto, básquet, noticias NBA, partidos NBA, jugadores NBA" />
+  <meta name="author" content="Martiniano Gilabert" />
+  <title>Inicio | NBA News</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="img/logo.webp" type="image/x-icon" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Tu CSS compilado desde SASS -->
+ <link rel="stylesheet" href="styles/styles.css"/>
+
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">NBA News</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="estadisticas.html">Estadisticas</a></li>
+            <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+            <li class="nav-item"><a class="nav-link" href="vivo.html">Vivo</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Portada -->
+  <section id="hero">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1>Bienvenido a NBA News</h1>
+      <p>Tu fuente diaria de noticias, análisis y estadísticas de la mejor liga del mundo</p>
+    </div>
+  </section>
+
+  <!-- Contenido principal -->
+  <main class="container mt-5">
+    <section class="row">
+      <article class="col-md-6 mb-4">
+        <h2>Últimos Partidos</h2>
+
+        <div class="match-result d-flex align-items-center justify-content-between mb-3 p-3 bg-light rounded shadow-sm">
+          <div class="team d-flex align-items-center">
+            <img src="img/lakers.webp" alt="Los Angeles Lakers" class="team-logo me-2" />
+            <span class="team-name fw-bold">Los Angeles Lakers</span>
+          </div>
+          <span class="team-score display-6 fw-bold text-primary fuego">102</span>
+          <span class="vs mx-3 fw-bold">VS</span>
+          <span class="team-score display-6 fw-bold text-danger">99</span>
+          <div class="team d-flex align-items-center">
+            <span class="team-name fw-bold">Golden State Warriors</span>
+            <img src="img/golden.webp" alt="Golden State Warriors" class="team-logo ms-2" />
+          </div>
+        </div>
+
+        <div class="match-result d-flex align-items-center justify-content-between mb-3 p-3 bg-light rounded shadow-sm">
+          <div class="team d-flex align-items-center">
+            <img src="img/bulls.webp" alt="Chicago Bulls" class="team-logo me-2" />
+            <span class="team-name fw-bold">Chicago Bulls</span>
+          </div>
+          <span class="team-score display-6 fw-bold text-primary fuego">110</span>
+          <span class="vs mx-3 fw-bold">VS</span>
+          <span class="team-score display-6 fw-bold text-danger">105</span>
+          <div class="team d-flex align-items-center">
+            <span class="team-name fw-bold">Boston Celtics</span>
+            <img src="img/boston.png" alt="Boston Celtics" class="team-logo ms-2" />
+          </div>
+        </div>
+
+        <div class="match-result d-flex align-items-center justify-content-between mb-3 p-3 bg-light rounded shadow-sm">
+          <div class="team d-flex align-items-center">
+            <img src="img/nets.png" alt="Brooklyn Nets" class="team-logo me-2" />
+            <span class="team-name fw-bold">Brooklyn Nets</span>
+          </div>
+          <span class="team-score display-6 fw-bold text-primary">95</span>
+          <span class="vs mx-3 fw-bold">VS</span>
+          <span class="team-score display-6 fw-bold text-danger fuego">97</span>
+          <div class="team d-flex align-items-center">
+            <span class="team-name fw-bold">Miami Heat</span>
+            <img src="img/miamiheat.png" alt="Miami Heat" class="team-logo ms-2" />
+          </div>
+        </div>
+
+        <div class="match-result d-flex align-items-center justify-content-between mb-3 p-3 bg-light rounded shadow-sm">
+          <div class="team d-flex align-items-center">
+            <img src="img/dallas.webp" alt="Dallas Mavericks" class="team-logo me-2" />
+            <span class="team-name fw-bold">Dallas Mavericks</span>
+          </div>
+          <span class="team-score display-6 fw-bold text-primary">88</span>
+          <span class="vs mx-3 fw-bold">VS</span>
+          <span class="team-score display-6 fw-bold text-danger fuego">92</span>
+          <div class="team d-flex align-items-center">
+            <span class="team-name fw-bold">Denver Nuggets</span>
+            <img src="img/denver.webp" alt="Denver Nuggets" class="team-logo ms-2" />
+          </div>
+        </div>
+      </article>
+
+      <article class="col-md-6 mb-4">
+        <h2>Estrellas de la Semana</h2>
+        <div class="d-flex align-items-center">
+          <img src="img/lebron.webp" alt="Jugador destacado" class="me-3 rounded" style="width: 80px; height: 80px; object-fit: cover;" />
+          <div>
+            <p>Lebron James se prepara para el inicio de su temporada número 23!!.</p>
+            <a href="https://www.espn.com.ar/basquetbol/" class="btn btn-primary btn-sm">Ver nota</a>
+          </div>
+        </div>
+        <div class="d-flex align-items-center">
+          <img src="img/curry.webp" alt="Jugador destacado" class="me-3 rounded" style="width: 80px; height: 80px; object-fit: cover;" />
+          <div>
+            <p>Steph Curry modo ON FIRE en los entrenamientos de tiro.</p>
+            <a href="https://www.espn.com.ar/basquetbol/" class="btn btn-primary btn-sm">Ver nota</a>
+          </div>
+        </div>
+        <div class="d-flex align-items-center">
+          <img src="img/manu.webp" alt="Jugador destacado" class="me-3 rounded" style="width: 80px; height: 80px; object-fit: cover;" />
+          <div>
+            <p>Manu en su rol de mentor para los rookies que prometen mucho esta temporada.</p>
+            <a href="https://www.espn.com.ar/basquetbol/" class="btn btn-primary btn-sm">Ver nota</a>
+          </div>
+        </div>
+        </div>
+        <div class="d-flex align-items-center">
+          <img src="img/luka.webp" alt="Jugador destacado" class="me-3 rounded" style="width: 80px; height: 80px; object-fit: cover;" />
+          <div>
+            <p>Tras los memes sobre el fisico de Luka, el esloveno se mostro en un estado fisico como nunca antes visto.</p>
+            <a href="https://www.espn.com.ar/basquetbol/" class="btn btn-primary btn-sm">Ver nota</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p class="mb-0">&copy; 2025 NBA News - Todos los derechos reservados.</p>
+  </footer>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

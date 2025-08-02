@@ -1,0 +1,197 @@
+// -----------------------------
+// Estilos para la portada (#hero)
+// -----------------------------
+
+// Contenedor principal de la sección "hero"
+#hero {
+  position: relative;
+  height: 100vh; // altura completa de la ventana
+  background: url('../img/kevingarnett-3646278_1280.jpg') no-repeat center 40% / cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 1;
+
+  // Capa oscura semi-transparente para mejorar contraste
+  .overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7); // opacidad para oscurecer la imagen
+    z-index: 2; // está por encima del fondo pero debajo del contenido
+  }
+
+  // Contenido textual principal, encima de la capa overlay
+  .content {
+    position: relative;
+    z-index: 3;
+    color: #fff; // texto blanco para contraste
+
+    h1 {
+      font-size: 3.5rem;
+      font-weight: bold;
+      animation: fadeInDown 1s ease; // animación para entrada suave desde arriba
+    }
+
+    p {
+      font-size: 1.5rem;
+      animation: fadeInUp 1.5s ease; // animación para entrada suave desde abajo
+    }
+  }
+}
+
+// -----------------------------
+// Animaciones
+// -----------------------------
+
+// Animación para que el elemento aparezca desplazándose desde arriba con fade-in
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// Animación para que el elemento aparezca desplazándose desde abajo con fade-in
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// -----------------------------
+// Botones pequeños en artículos
+// -----------------------------
+
+article .btn-sm {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+// -----------------------------
+// Resultados de partidos
+// -----------------------------
+
+.match-result {
+  // Logo del equipo, tamaño y estilo para mantener proporción
+  .team-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+  }
+
+  // Nombre del equipo con tamaño legible
+  .team-name {
+    font-size: 1.1rem;
+  }
+
+  // Puntaje en tamaño destacado para fácil lectura
+  .team-score {
+    font-size: 2rem;
+  }
+
+  // Resaltar filas ganadoras con fondo verde claro
+  .table-success {
+    background-color: #d4edda !important;
+  }
+
+  // Texto "vs" entre equipos, estilo neutral y tamaño medio
+  .vs {
+    font-size: 1.5rem;
+    color: #666;
+  }
+}
+
+// -----------------------------
+// Resaltar la primera fila de la tabla (líder o destacado)
+// -----------------------------
+
+table tbody tr:first-child {
+  background-color: #fff3cd; // amarillo claro para destacar
+  font-weight: bold;
+}
+
+// -----------------------------
+// Estilos para ítems de galería
+// -----------------------------
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); // sombra sutil
+  transition: transform 0.3s ease;
+
+  img {
+    transition: transform 0.4s ease, filter 0.4s ease;
+    display: block;
+    width: 100%;
+  }
+
+  // Efecto hover para agrandar y aclarar imagen
+  &:hover img {
+    transform: scale(1.1);
+    filter: brightness(1.1);
+  }
+}
+
+// -----------------------------
+// Estilos para galería general (#galeria)
+// -----------------------------
+
+#galeria {
+  h2 {
+    color: #0d6efd; // color azul bootstrap para títulos
+  }
+
+  .img-galeria {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; // recorta y mantiene proporción
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    // Efecto hover para agrandar y sombra destacada
+    &:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+  }
+}
+
+// -----------------------------
+// Animación personalizada "fuego" para textos destacados
+// -----------------------------
+
+@keyframes fuego {
+  0% {
+    transform: scale(1);
+    filter: brightness(1) hue-rotate(0deg);
+    text-shadow: 0 0 5px #ff0, 0 0 10px #f00, 0 0 15px #f90;
+  }
+  50% {
+    transform: scale(1.1);
+    filter: brightness(1.3) hue-rotate(30deg);
+    text-shadow: 0 0 10px #f90, 0 0 20px #ff0, 0 0 30px #f00;
+  }
+  100% {
+    transform: scale(1);
+    filter: brightness(1) hue-rotate(0deg);
+    text-shadow: 0 0 5px #ff0, 0 0 10px #f00, 0 0 15px #f90;
+  }
+}
+
+// Clase para aplicar animación fuego a cualquier texto
+.fuego {
+  animation: fuego 1s infinite ease-in-out;
+  color: #ff4500;
+  font-weight: bold;
+}
